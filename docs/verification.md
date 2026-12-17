@@ -32,3 +32,9 @@ in `output/pdf/biol-1_combined.pdf`, the HTML in `output/web/index.html`, and
 the validation report in `output/reports/validation_report.json`. The staged
 manuscript and figure are working products. The course and bulk publication
 paths remain the original teaching distribution.
+
+A successful verification exits zero for both Template stages, marks all
+checks passed in the validation report, and writes
+`output/reports/rendered_provenance.json`. The inventory summary reports zero
+missing and zero additional file objects for each bulk view. See the
+[inventory interface](api/README.md) for the output fields.
