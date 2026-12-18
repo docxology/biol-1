@@ -21,9 +21,8 @@ laboratory protocols, slides, practice quizzes, study guides and review dashboar
 - [Full flat export](https://github.com/docxology/biol-1/tree/main/full_flat) and [all-files mirror](https://github.com/docxology/biol-1/tree/main/ALL_FILES): bulk downloads.
 
 Open dashboard HTML files in a browser. Print the PDFs at their original scale.
-Student practice tests use a duplex tear-off answer sheet: the first page records
-multiple-choice and fill-in answers; the reverse begins free response. Follow the
-instructions printed on each packet.
+Follow the answer-sheet instructions in each practice-test packet. In cumulative
+Practice Test 04, page 2 contains Part B and free response starts on page 3.
 
 ## Course sequence
 
