@@ -17,6 +17,11 @@ private authoring copies. The documented generator does not copy this public
 | [`labs/`](../labs/), [`dashboards/`](../dashboards/), [`practice_tests/`](../practice_tests/), [`review_materials/`](../review_materials/) | Handouts, optional interactive resources, and review sets |
 | [`full_flat/`](../full_flat/), [`ALL_FILES/`](../ALL_FILES/) | Bulk distribution views |
 
+The publication profile renders practice tests and answer keys as PDF and DOCX.
+The practice-test copy step also includes the Markdown source for each student
+version and key. The four sets therefore contribute 24 published files across
+three formats. The Markdown copies do not require a Markdown render target.
+
 Practice-test keys and module study keys are public study resources. The
 maintainer policy keeps exams, exam answer keys, accommodations, and private
 institutional material in the authoring repository. The
