@@ -12,7 +12,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-AUDITED = "19b2fd0647ba55de77fbbb385eda7a4ba6fe05de"
+AUDITED = "b50cb2ee45f678694fc2879c44b5ed6acc4f4023"
 ORGANIZED = {
     "course", "dashboards", "homework", "labs", "module_keys", "modules",
     "practice_tests", "review_materials", "slides",
@@ -47,6 +47,23 @@ def format_pairs(paths):
     return len(pdf)
 
 
+def check_lab_bundles(groups):
+    owners = defaultdict(list)
+    for path in groups["modules"]:
+        module, _, name = path.partition("/")
+        if name.startswith("lab-"):
+            owners[name].append(module)
+    expected = {name for name in groups["labs"] if name.endswith((".pdf", ".docx"))}
+    expected |= {
+        name for name in groups["dashboards"] if name.startswith("lab-") and name.endswith(".html")
+    }
+    missing = sorted(expected - set(owners))
+    duplicated = sorted(name for name, modules in owners.items() if len(modules) != 1)
+    if missing or duplicated:
+        raise ValueError(f"Module bundle lab coverage failed: missing={missing}, duplicated={duplicated}")
+    return len(owners)
+
+
 def summarize(groups):
     bundles = groups["modules"]
     module_names = {path.split("/", 1)[0] for path in bundles}
@@ -78,6 +95,7 @@ def summarize(groups):
         }
     dashboards = groups["dashboards"]
     practice_tests = groups["practice_tests"]
+    lab_bundle_files = check_lab_bundles(groups)
     return {
         "audited_commit": AUDITED,
         "course_files": len(groups["course"]),
@@ -88,6 +106,7 @@ def summarize(groups):
         "quiz_matched_paths": quiz_matches,
         "quiz_format_pairs": sum(format_pairs(groups[name]) for name in root_modules),
         "lab_format_pairs": format_pairs(groups["labs"]),
+        "lab_bundle_files": lab_bundle_files,
         "dashboard_files": len(dashboards),
         "lab_dashboards": sum(path.startswith("lab-") and path.endswith(".html") for path in dashboards),
         "review_dashboards": sum(path.startswith("exam-") and path.endswith(".html") for path in dashboards),
