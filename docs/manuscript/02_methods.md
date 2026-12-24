@@ -1,7 +1,7 @@
 # Inventory methods {#sec:inventory-methods}
 
 The audit fixes the public reference at commit
-`19b2fd0647ba55de77fbbb385eda7a4ba6fe05de`. We enumerate tracked blobs with
+`b50cb2ee45f678694fc2879c44b5ed6acc4f4023`. We enumerate tracked blobs with
 `git ls-tree -rz`, split the NUL-delimited entries into path and object ID,
 and classify paths by their top-level collection [@gitlstree]. This method
 works from a blobless checkout because the inventory reads Git trees only.

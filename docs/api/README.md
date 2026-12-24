@@ -20,5 +20,6 @@ Within the producer, `inventory()` groups the selected tree blobs by top-level
 folder. `summarize(groups)` computes the distribution summary. `stage(results)`
 writes the optional local artifacts. These functions are implementation details.
 Git errors stop the command. The summarizer also raises an error if expected
-PDF/DOCX pairs are incomplete or if the root quiz folders differ from the
-module bundle inventory.
+PDF/DOCX pairs are incomplete, if a lab handout or lab dashboard is missing
+from the module bundles or appears in more than one bundle, or if the root
+quiz folders differ from the module bundle inventory.

@@ -1,7 +1,7 @@
 # Offline verification
 
 Use a checkout containing the audited Git commit
-`19b2fd0647ba55de77fbbb385eda7a4ba6fe05de`. The inventory reads tree entries
+`b50cb2ee45f678694fc2879c44b5ed6acc4f4023`. The inventory reads tree entries
 rather than opening file objects. A blobless sparse checkout with the root
 documentation and `docs/` is sufficient. Keep teaching and bulk folders in
 the Git index. They do not have to be materialized.

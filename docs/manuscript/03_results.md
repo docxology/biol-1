@@ -3,7 +3,7 @@
 | Public resource | Observed coverage in the pinned tree |
 | --- | --- |
 | Course administration | 4 files in syllabus and schedule format pairs |
-| Module bundles | 16 directories, 224 tracked paths |
+| Module bundles | 16 directories, 227 tracked paths |
 | Per-module quizzes | 32 files, all matched by path and blob ID inside their module bundles |
 | Lab handouts | 17 stems with both PDF and DOCX |
 | Dashboards | 20 HTML files, comprising 17 lab and 3 review dashboards |
@@ -11,7 +11,7 @@
 | Review worksheets | 4 stems with both PDF and DOCX |
 | Slides | 32 PDFs in full and notes decks |
 
-The organized tree has 490 resource paths and 266 distinct file objects.
+The organized tree has 493 resource paths and 266 distinct file objects.
 `full_flat/` contains 266 paths and `ALL_FILES/` contains 756 paths. Their
 distinct-object counts both equal 266. Each bulk view covers the organized
 object set with zero missing or additional file objects. The duplicate paths
