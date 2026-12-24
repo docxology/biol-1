@@ -44,8 +44,10 @@ Practice Test 04, page 2 contains Part B and free response starts on page 3.
 16. Capstone Systems Synthesis
 
 Unit review sets cover Modules 01–06, 07–11 and 12–16 respectively. The final
-review is cumulative. Lab numbers run one ahead of the matching module from
-Lab 06 onward; use the schedule for the actual lecture/lab pairing.
+review is cumulative. Module 1 pairs with Lab 1, Module 2 with Labs 2–3, and
+from Module 3 onward the lab number runs one ahead of the matching module
+(Module 3 → Lab 4, Module 4 → Lab 5, and so on); use the schedule for the
+actual lecture/lab pairing.
 
 ## Unit 3 — Modules 12–16
 
