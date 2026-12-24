@@ -75,6 +75,21 @@ def summarize(groups):
         for module in root_modules
         for path, object_id in groups[module].items()
     }
+    bundle_quizzes = {
+        path: object_id
+        for path, object_id in bundles.items()
+        if path.split("/", 1)[1].endswith(("-practice-quiz.pdf", "-practice-quiz.docx"))
+    }
+    missing = sorted(set(quizzes) - set(bundle_quizzes))
+    extra = sorted(set(bundle_quizzes) - set(quizzes))
+    drifted = sorted(
+        path for path, object_id in quizzes.items() if bundles.get(path) != object_id
+    )
+    if missing or extra or drifted:
+        raise ValueError(
+            "Module bundle quiz inventory failed: "
+            f"missing={missing}, extra={extra}, mismatched={drifted}"
+        )
     quiz_matches = sum(bundles.get(path) == object_id for path, object_id in quizzes.items())
     organized = [
         object_id
