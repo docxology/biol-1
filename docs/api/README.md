@@ -24,3 +24,5 @@ PDF/DOCX pairs are incomplete, if a lab handout or lab dashboard is missing
 from the module bundles or appears in more than one bundle, or if a module
 practice quiz is missing from, extra to, or does not match the blob in its
 module bundle or root quiz folder.
+
+- [Generated API index](index.md)
