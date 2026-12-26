@@ -1,0 +1,11 @@
+{
+  "fig:distribution-coverage": {
+    "label": "fig:distribution-coverage",
+    "filename": "distribution-coverage.png",
+    "caption": "Counts of tracked paths and distinct Git blob IDs for the organized resources and the two bulk views.",
+    "metadata": {
+      "alt_text": "Counts of tracked paths and distinct Git blob IDs for the organized resources and the two bulk views."
+    },
+    "generated_by": "docs/inventory.py"
+  }
+}
