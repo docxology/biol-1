@@ -1,0 +1,18 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "BIOL-1: General Biology",
+  "description": "BIOL-1 General Biology course materials for College of the Redwoods, Pelican Bay (Fall 2026): modules, slides, labs, homework, practice tests, and review materials.",
+  "version": "0.1.0",
+  "license": "https://spdx.org/licenses/CC-BY-NC-4.0",
+  "codeRepository": "https://github.com/docxology/biol-1",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Daniel Ari",
+      "familyName": "Friedman"
+    }
+  ],
+  "dateCreated": "2026-12-26",
+  "dateModified": "2026-12-26"
+}
