@@ -1,0 +1,6 @@
+[project]
+name = "biol-1"
+version = "0.1.0"
+description = "College of the Redwoods, Pelican Bay | Fall 2026"
+requires-python = ">=3.11"
+dependencies = []

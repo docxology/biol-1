@@ -1,6 +1,7 @@
 paper:
   title: "BIOL-1 General Biology: An Inventory of the Public Course Resources"
   subtitle: "Coverage and distribution in the Fall 2026 publication"
+  version: "0.1.0"
 authors:
   - name: "BIOL-1 repository documentation"
 publication:
@@ -21,3 +22,12 @@ render:
     docx: false
     epub: false
     slides: false
+
+files:
+  - 00_abstract.md
+  - 01_repository_design.md
+  - 02_methods.md
+  - 03_results.md
+  - 04_use.md
+  - 05_limitations.md
+  - 99_references.md
