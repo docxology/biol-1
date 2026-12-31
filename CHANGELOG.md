@@ -1,10 +1,15 @@
 # Changelog
 
 All notable changes to `biol-1` are documented here. The format follows
-[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
-[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
+
+## [2026.12.30] (planned)
+
+- Use [calendar versions](docs/guides/versioning-and-releases.md) for new
+  repository revisions. The Fall 2026 course materials and the
+  [0.1.0 release record](docs/releases/v0.1.0.md) remain unchanged.
 
 ## [0.1.0] - 2026-12-26
 
