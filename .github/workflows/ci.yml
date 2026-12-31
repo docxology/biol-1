@@ -14,6 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Fetch the pinned inventory tree
+        run: |
+          audited=b50cb2ee45f678694fc2879c44b5ed6acc4f4023
+          git fetch --no-tags --no-write-fetch-head --no-recurse-submodules \
+            --depth=1 --filter=blob:none origin "$audited"
+          git rev-parse --verify "$audited^{tree}"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

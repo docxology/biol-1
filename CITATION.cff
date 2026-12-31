@@ -3,7 +3,7 @@ message: "If you use this work, please cite it as below."
 type: software
 title: "biol-1"
 license: CC-BY-NC-4.0
-version: 0.1.0
+version: "2026.12.30"
 authors:
   - family-names: Friedman
     given-names: Daniel Ari

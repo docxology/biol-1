@@ -1,11 +1,17 @@
 # Versioning and releases
 
-`biol-1` uses Semantic Versioning (or CalVer `YYYY.MM.DD[.N]`). The version
-must agree in `pyproject.toml`, the package `__version__` when present,
-`CITATION.cff`, and the newest released `CHANGELOG.md` heading.
+The [changelog](../../CHANGELOG.md) identifies `2026.12.30` as the planned
+development version. This date applies to the repository revision. The
+Fall 2026 course term and the [0.1.0 release](../releases/v0.1.0.md) of
+December 26, 2026 retain their original dates.
 
-Current version: `0.1.0`.
+Use `YYYY.MM.DD` for the first development version on a date. Append `.1`,
+`.2` and so on for further revisions that day. Keep `pyproject.toml`,
+`CITATION.cff`, `codemeta.json`, `docs/manuscript/config.yaml` and the
+planned changelog heading in sync. Omit `date-released` until publication.
 
-Before release: regenerate derived docs, run tests, add release notes under
-`docs/releases/`, and tag only with maintainer authorization. Never move or
-delete tags or minted DOIs.
+Before release, follow the [offline verification guide](../verification.md),
+run the [tests](testing.md) and add release notes under `docs/releases/`.
+At release, replace the planned heading with a dated entry and record the
+release date in `CITATION.cff`. Tag only with maintainer authorization.
+Never move or delete tags or minted DOIs.
