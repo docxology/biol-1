@@ -2,11 +2,9 @@
 
 BIOL-1 General Biology course materials for College of the Redwoods, Pelican Bay (Fall 2026): modules, slides, labs, homework, practice tests, and review materials.
 
-## Install and run local checks
+## Find course materials
 
-```bash
-This repository contains course materials (PDFs, slides, handouts, and practice materials) rather than a software package. Start with `docs/course-guide.md`.
-```
+Start with the [course guide](../course-guide.md) for PDFs, slides, handouts, and practice materials.
 
 ## Verification
 
